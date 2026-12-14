@@ -39,7 +39,8 @@ portfolio/
 │   ├── images/
 │   │   └── projects/       # Screenshot proyek teranonimkan (JPEG/PNG)
 │   └── documents/
-│       └── cv.pdf          # File CV PDF (sertifikat pakai link Google Drive PDF)
+│       ├── cv.pdf          # File CV PDF
+│       └── certificates/   # File sertifikat dalam format PDF
 ├── DESIGN.md               # Aturan desain wajib
 ├── CONTENT_NEEDED.md       # Checklist data yang belum lengkap
 └── NATIVE_GUIDE.md         # Dokumen panduan arsitektur native ini
@@ -52,9 +53,9 @@ portfolio/
 ## 3. Aturan Implementasi Native
 
 ### A. Data Terpusat (`js/data.js`)
-- Gunakan format modul ES (`export const portfolioData = { ... }`) atau objek statis agar struktur datanya bersih.
-- **Kenapa `js/data.js` dan bukan `fetch('content.json')`?**
-  Dengan `js/data.js`, data tidak gagal dimuat oleh CORS ketika file dibuka secara lokal atau dipreview cepat, namun tetap rapi dipisahkan dari HTML/DOM. Jika dijalankan lewat static server (`npx serve`, `python -m http.server`, Live Server, atau Nginx), `<script type="module" src="./js/main.js">` berjalan mulus tanpa bundler.
+- Gunakan objek global terstruktur (`window.PORTFOLIO_DATA = { ... }`) yang dimuat lewat `<script defer src="./js/data.js"></script>` sebelum `js/main.js`.
+- **Kenapa `window.PORTFOLIO_DATA` di `js/data.js` dan bukan `fetch('content.json')` atau ES Module `import`?**
+  Dengan pola script standar + `defer`, `index.html` dapat dibuka langsung dari file lokal (`file://`) maupun disajikan lewat static server (Nginx, GitHub Pages, Cloudflare Pages, Vercel) tanpa error CORS maupun butuh bundler.
 - Seluruh teks bilingual (`id` dan `en`), daftar proyek, matriks skill, pendidikan, sertifikat, dan link kontak harus ada di file ini—**bukan** tersebar di HTML dan JS.
 - Jangan mengarang data yang belum tersedia; pertahankan penanda `TODO:` sesuai [`CONTENT_NEEDED.md`](CONTENT_NEEDED.md).
 
@@ -120,8 +121,8 @@ Dilarang menambahkan state management kompleks, router kustom, atau komponen ber
 ## 4. Aturan Maintenance ke Depan
 
 - **Menambah/mengubah proyek:** Cukup tambah atau edit satu objek di array `projects` pada `js/data.js`, lalu taruh gambarnya (`.jpg`/`.jpeg`/`.png`, tanpa `.webp`) di `assets/images/projects/`.
-- **Menambah sertifikat:** Cukup edit array `certificates` pada `js/data.js` dan isi link Google Drive file PDF-nya (`pdfDriveUrl`).
-- **Catatan format media:** Website ini **tidak menggunakan `.webp`**. Gambar proyek memakai screenshot berformat **JPEG/PNG** yang sudah dikompres, sedangkan seluruh sertifikat ditautkan ke **file PDF di Google Drive** (ditampilkan sebagai kartu info + tombol/tautan buka PDF).
+- **Menambah sertifikat:** Cukup edit array `certificates` pada `js/data.js` dan taruh file PDF-nya di `assets/documents/certificates/`.
+- **Catatan format media:** Website ini **tidak menggunakan `.webp`**. Gambar proyek memakai format **JPEG/PNG** yang sudah dikompres, sedangkan seluruh sertifikat memakai format **PDF** (ditampilkan sebagai kartu info + tombol/tautan buka PDF, atau embed/pratinjau ringan bila perlu).
 - **Mengubah copywriting atau status magang:** Cukup edit `profile` dan `about` pada `js/data.js`.
 - **Menghindari duplikasi tampilan:** Jika ada bagian berulang (misal kartu proyek dan kartu sertifikat), gunakan 1 fungsi helper kecil di `js/main.js` alih-alih menyalin markup berulang kali di HTML.
 
@@ -138,4 +139,4 @@ Jika proyek saat ini masih menggunakan Next.js/framework dan siap diubah ke nati
    - Cek tampilan di layar `360px` dan `1280px+`.
    - Cek navigasi keyboard, kontras warna, toggle `ID | EN`, dan kondisi `prefers-reduced-motion`.
    - Cek semua link tidak ada yang mati atau placeholder palsu.
-5. **Bersihkan File Framework Lama:** Setelah versi native diverifikasi berjalan baik oleh pemilik, baru hapus file konfigurasi dan komponen framework lama (`src/`, `package.json`, `next.config.*`, `tsconfig.json`, dll.), lalu perbarui `README.md` agar mencerminkan cara menjalankan situs statis.
+- **Semua checklist di atas sudah terimplementasi pada versi native saat ini** (`index.html`, `css/style.css`, `js/data.js`, `js/main.js`, `assets/`).

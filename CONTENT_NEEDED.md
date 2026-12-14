@@ -1,24 +1,24 @@
 # Content Needed Before Publishing
 
-Seluruh konten portofolio berada di satu file: [`src/data/content.ts`](src/data/content.ts).
+Seluruh konten portofolio berada di satu file: [`js/data.js`](js/data.js).
 Ganti setiap `TODO:` berikut sebelum dipublikasikan:
 
-## 1. Profil & Kontak (`portfolioContent.profile`)
+## 1. Profil & Kontak (`window.PORTFOLIO_DATA.profile`)
 
-- [ ] `name` — Nama lengkap Anda
+- [x] `name` — Isa Bagus Prakoso
 - [ ] `availability` — Bulan mulai magang, durasi, sistem kerja (onsite/remote), dan lokasi
 - [ ] `email` — Email aktif
 - [ ] `githubUrl` — Tautan GitHub
 - [ ] `linkedinUrl` — Tautan LinkedIn
-- [ ] `cvUrl` — Simpan file PDF di `public/documents/cv.pdf`, lalu isi `'/documents/cv.pdf'`
+- [ ] `cvUrl` — Simpan file PDF di `assets/documents/cv.pdf`, lalu isi `'./assets/documents/cv.pdf'`
 
-## 2. Gambar & Link Project (`portfolioContent.projects`)
+## 2. Screenshot Project (`window.PORTFOLIO_DATA.projects`)
 
-Untuk menampilkan gambar di bagian Project, simpan gambar berformat **JPEG/PNG** (bukan WebP) di `public/images/projects/` (atau `assets/images/projects/` pada versi native), lalu isi properti `image` pada project terkait:
+Untuk menampilkan pratinjau di bagian Project, simpan screenshot berformat **JPEG/PNG** (tanpa `.webp`) di `assets/images/projects/`, lalu isi properti `screenshot` pada project terkait:
 
-```ts
-image: {
-  src: '/images/projects/e-report.png', // atau .jpg / .jpeg
+```js
+screenshot: {
+  src: './assets/images/projects/e-report.png', // atau .jpg / .jpeg
   alt: {
     id: 'Tampilan aplikasi E-Report pada desktop dan ponsel',
     en: 'E-Report application interface on desktop and mobile',
@@ -26,20 +26,18 @@ image: {
 },
 ```
 
-- [ ] `e-report`: tambah `image` (teranonimkan) & `links` jika tersedia
-- [ ] `mini-erp`: tambah `image` (teranonimkan) & `links` jika tersedia
-- [ ] `pakan-pintar-qurban`: tambah `image` & `links.demo` / `links.repo` jika tersedia
-- [ ] `mini-home-server`: tambah `image` topologi/server aman & `commandSnippet` nyata jika ingin ditampilkan
+- [ ] `e-report`: tambah `screenshot` (teranonimkan) & `links` jika tersedia
+- [ ] `mini-erp`: tambah `screenshot` (teranonimkan) & `links` jika tersedia
+- [ ] `pakan-pintar-qurban`: tambah `screenshot` & `links.demo` / `links.repo` jika tersedia
+- [ ] `mini-home-server`: tambah `screenshot` topologi/server aman jika ingin ditampilkan
 
-## 3. Link Google Drive PDF & Tahun Sertifikat (`portfolioContent.certificates`)
+## 3. Link Google Drive PDF & Tahun Sertifikat (`window.PORTFOLIO_DATA.certificates`)
 
-Seluruh sertifikat menggunakan format **PDF yang disimpan di Google Drive** (tidak perlu menaruh file gambar/PDF lokal di repository). Isi `pdfDriveUrl` dengan tautan Google Drive yang sudah diset akses lihatnya (*Anyone with the link - Viewer*):
+Seluruh sertifikat menggunakan format **PDF yang disimpan di Google Drive**. Isi `pdfDriveUrl` dengan tautan Google Drive yang sudah diset akses lihatnya (*Anyone with the link - Viewer*):
 
-```ts
+```js
 pdfDriveUrl: 'https://drive.google.com/file/d/.../view',
 ```
 
-- [ ] `mtcna`: isi `year`, `verificationUrl`, dan `pdfDriveUrl` (link Google Drive PDF)
-- [ ] `sap`: isi `year`, judul lengkap sertifikat, `verificationUrl`, dan `pdfDriveUrl`
-- [ ] `huawei`: isi `year`, judul lengkap track sertifikat, `verificationUrl`, dan `pdfDriveUrl`
+- [x] `huawei`: `pdfDriveUrl` sudah terisi, tinggal isi `year` aktual
 - [ ] `finalis-prototype`: isi `verificationUrl` dan `pdfDriveUrl` piagam jika ada

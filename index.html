@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isa Bagus Prakoso — Portofolio Software Development</title>
+    <meta
+      name="description"
+      content="Portofolio mahasiswa S1 Rekayasa Perangkat Lunak yang membangun aplikasi web (Laravel, Next.js) dan memahami jaringan serta server (MikroTik, Proxmox, Docker, Nginx)."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="Portofolio Software Development — Aplikasi Web &amp; Jaringan" />
+    <meta
+      property="og:description"
+      content="Aplikasi web, sistem pelaporan, prototipe lomba, serta server lab pribadi."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Familjen+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link" data-i18n="nav.skipToContent">
+      Lewati ke konten utama
+    </a>
+
+    <header class="site-header">
+      <div class="container-wide header-inner">
+        <a href="#top" class="brand-link" id="brand-name">Isa Bagus Prakoso</a>
+
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+          <a href="#tentang" class="nav-link" data-i18n="nav.info">Info</a>
+          <a href="#sertifikat" class="nav-link" data-i18n="nav.certificates">Sertifikat</a>
+          <a href="#projek" class="nav-link" data-i18n="nav.projects">Projek</a>
+          <a href="#skill" class="nav-link" data-i18n="nav.skills">Skill</a>
+          <a href="#kontak" class="nav-link" data-i18n="nav.contact">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Pilih bahasa" id="lang-switch">
+            <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">
+              ID
+            </button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">
+              EN
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
+            aria-label="Buka menu"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+
+      <nav
+        id="mobile-navigation"
+        class="mobile-nav"
+        aria-label="Navigasi ponsel"
+        hidden
+      >
+        <ul class="mobile-nav-list">
+          <li><a href="#tentang" class="mobile-nav-link" data-i18n="nav.info">Info</a></li>
+          <li>
+            <a href="#sertifikat" class="mobile-nav-link" data-i18n="nav.certificates">Sertifikat</a>
+          </li>
+          <li><a href="#projek" class="mobile-nav-link" data-i18n="nav.projects">Projek</a></li>
+          <li><a href="#skill" class="mobile-nav-link" data-i18n="nav.skills">Skill</a></li>
+          <li><a href="#kontak" class="mobile-nav-link" data-i18n="nav.contact">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <!-- 1. Hero -->
+      <section id="top" class="hero-section">
+        <div class="container-wide">
+          <div class="hero-panel">
+            <div class="hero-content">
+              <div class="hero-stack">
+                <p class="eyebrow" id="hero-status"></p>
+                <h1 class="hero-title" id="hero-name">Isa Bagus Prakoso</h1>
+                <p class="hero-lead" id="hero-sentence"></p>
+                <div class="hero-meta">
+                  <p class="hero-seeking" id="hero-seeking"></p>
+                  <p class="hero-availability" id="hero-availability" hidden></p>
+                </div>
+                <div class="hero-cta">
+                  <a href="#projek" class="btn btn-primary" data-i18n="hero.viewProjects">
+                    Lihat project
+                  </a>
+                  <a href="#kontak" class="btn btn-outline" id="hero-cv-btn" data-i18n="hero.downloadCv">
+                    Lihat CV
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <aside class="hero-aside" aria-label="Fokus portofolio">
+              <img class="profile-photo" src="./assets/images/profile.jpeg" alt="Foto profil Isa Bagus Prakoso" />
+              <div class="focus-card">
+                <p class="focus-card-label" id="hero-focus-title">Portfolio focus</p>
+                <div class="focus-grid" id="hero-focus-grid"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Tentang & Pendidikan -->
+      <section id="tentang" class="section-light">
+        <div class="container-narrow">
+          <div class="section-block section-divider">
+            <div class="about-grid">
+              <div class="about-copy">
+                <h2 class="section-title" data-i18n="about.heading">Tentang saya</h2>
+                <div class="about-paragraphs" id="about-paragraphs"></div>
+              </div>
+
+              <div class="education-col">
+                <h3 class="education-heading" data-i18n="about.educationHeading">Pendidikan</h3>
+                <div class="education-list" id="education-list"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Sertifikat & Pencapaian -->
+      <section id="sertifikat" class="section-light">
+        <div class="container-narrow">
+          <div class="section-block section-block-compact">
+            <div class="section-header">
+              <h2 class="section-title" data-i18n="certificates.heading">
+                Sertifikat dan Pencapaian
+              </h2>
+              <p class="section-subtitle" data-i18n="certificates.subheading">
+                Sertifikasi dan pencapaian kompetisi.
+              </p>
+            </div>
+            <div class="cert-grid" id="certificates-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Project Pilihan -->
+      <section id="projek" class="section-dark">
+        <div class="container-wide">
+          <div class="section-dark-inner">
+            <div class="section-header">
+              <h2 class="section-title section-title-light" data-i18n="projects.heading">
+                Project pilihan
+              </h2>
+              <p class="section-subtitle section-subtitle-light" data-i18n="projects.subheading">
+                Aplikasi web, prototipe, dan server lab yang pernah saya bangun dan kelola.
+              </p>
+            </div>
+            <div class="project-grid" id="projects-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Skill Matriks -->
+      <section id="skill" class="section-light">
+        <div class="container-narrow">
+          <div class="section-block section-block-compact section-divider">
+            <div class="section-header">
+              <h2 class="section-title" data-i18n="skills.heading">Skill</h2>
+              <p class="section-subtitle" data-i18n="skills.subheading">
+                Keahlian dikelompokkan menurut konteksnya: perkuliahan dan proyek, eksplorasi server mandiri, serta jaringan.
+              </p>
+            </div>
+            <div class="skill-groups" id="skill-groups"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Kontak -->
+      <section id="kontak" class="section-light">
+        <div class="container-narrow">
+          <div class="section-block">
+            <div class="contact-wrap">
+              <h2 class="section-title" data-i18n="contact.heading">Kontak</h2>
+              <div id="contact-email-area"></div>
+              <div class="contact-links" id="contact-links"></div>
+              <p class="contact-closing" id="contact-closing"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container-narrow footer-inner">
+        <p class="footer-name" id="footer-name">Isa Bagus Prakoso</p>
+        <a href="#top" class="footer-top-link" data-i18n="footer.backToTop">Kembali ke atas</a>
+      </div>
+    </footer>
+
+    <!-- Modal detail lengkap project -->
+    <dialog id="project-dialog" class="native-dialog" aria-labelledby="project-dialog-title">
+      <div class="dialog-shell" id="project-dialog-body"></div>
+    </dialog>
+
+    <!-- Modal lightbox screenshot project -->
+    <dialog id="image-dialog" class="native-dialog image-dialog" aria-labelledby="image-dialog-caption">
+      <div class="image-dialog-shell">
+        <div class="image-dialog-bar">
+          <p class="image-dialog-caption" id="image-dialog-caption"></p>
+          <button type="button" class="dialog-close-btn" id="image-dialog-close">Tutup</button>
+        </div>
+        <div class="image-dialog-frame">
+          <img id="image-dialog-img" src="" alt="" />
+        </div>
+      </div>
+    </dialog>
+
+    <script defer src="./js/data.js"></script>
+    <script defer src="./js/main.js"></script>
+  </body>
+</html>
