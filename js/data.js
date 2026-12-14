@@ -27,9 +27,9 @@ window.PORTFOLIO_DATA = {
         languageLabel: 'Pilih bahasa',
       },
       hero: {
-        focusTitle: 'Portfolio focus',
+        focusTitle: 'Fokus keahlian',
         viewProjects: 'Lihat project',
-        downloadCv: 'Unduh CV',
+        downloadCv: 'Lihat CV',
       },
       about: {
         heading: 'Tentang saya',
@@ -81,7 +81,7 @@ window.PORTFOLIO_DATA = {
         copiedEmail: 'Tersalin',
         githubLabel: 'GitHub',
         linkedinLabel: 'LinkedIn',
-        downloadCv: 'Unduh CV',
+        downloadCv: 'Lihat CV',
         todoContactNote:
           'TODO: Isi email, GitHub, LinkedIn, dan path file CV di js/data.js.',
       },
@@ -107,7 +107,7 @@ window.PORTFOLIO_DATA = {
       hero: {
         focusTitle: 'Portfolio focus',
         viewProjects: 'View projects',
-        downloadCv: 'Download CV',
+        downloadCv: 'View CV',
       },
       about: {
         heading: 'About me',
@@ -115,7 +115,7 @@ window.PORTFOLIO_DATA = {
       },
       certificates: {
         heading: 'Certificates and achievements',
-        subheading: 'Technical certifications and competition recognition.',
+        subheading: 'Certifications and competition achievements.',
         pdfReadyBadge: 'PDF · Google Drive',
         pdfUnavailable: 'PDF link not available yet',
         openPdf: 'Open in Google Drive',
@@ -158,7 +158,7 @@ window.PORTFOLIO_DATA = {
         copiedEmail: 'Copied',
         githubLabel: 'GitHub',
         linkedinLabel: 'LinkedIn',
-        downloadCv: 'Download CV',
+        downloadCv: 'View CV',
         todoContactNote:
           'TODO: Add email, GitHub, LinkedIn, and CV file path in js/data.js.',
       },
@@ -175,19 +175,24 @@ window.PORTFOLIO_DATA = {
       en: 'Undergraduate Software Engineering Student (2024 – present)',
     },
     specificSentence: {
-      id: 'Mahasiswa RPL yang membuat aplikasi web dengan Laravel dan Next.js serta memasang server dan jaringan MikroTik sendiri.',
-      en: 'Software Engineering student building web applications with Laravel and Next.js while setting up Linux servers and MikroTik networks.',
+      id: 'Mahasiswa RPL yang mengembangkan Aplikasi Web lewat, mengeksplorasi server secara mandiri, serta memiliki kemampuan dasar jaringan dan mikrotik.',
+      en: 'A Software Engineering student who develops web applications, explores servers independently, and has foundational networking and MikroTik skills.',
     },
     seekingPositions: {
       id: 'Fokus: Pengembangan Aplikasi Web, Backend, Server dan Jaringan',
-      en: 'Seeking Fullstack, Backend, Web Developer, Network & Infrastructure, or IT Support internship',
+      en: 'Focus: Web Application Development, Backend, Servers, and Networking',
     },
     availability: {
       // TODO: Isi bulan mulai, durasi, sistem kerja (onsite/remote), dan lokasi
       id: '',
       en: '',
     },
-    focusAreas: ['Web development', 'Network', 'Backend', 'Infrastructure'],
+    focusAreas: [
+      { id: 'Pengembangan web', en: 'Web development' },
+      { id: 'Jaringan', en: 'Networking' },
+      { id: 'Backend', en: 'Backend' },
+      { id: 'Infrastruktur', en: 'Infrastructure' },
+    ],
     aboutParagraphs: {
       id: [
         'Saya merupakan mahasiswa S1 Rekayasa Perangkat Lunak di Universitas Pignatelli Triputra sejak 2024. Memiliki ketertarikan pada pengembangan aplikasi berbasis web, pengelolaan basis data, serta infrastruktur dan jaringan komputer.',
@@ -195,19 +200,19 @@ window.PORTFOLIO_DATA = {
         'Saya senang mempelajari teknologi baru, memahami bagaimana berbagai komponen sistem saling terhubung, serta mengembangkan solusi teknologi berdasarkan kebutuhan dan permasalahan yang ada.',
       ],
       en: [
-        'I have been studying Software Engineering at Universitas Pignatelli Triputra since 2024, following vocational training in Computer and Network Engineering at SMK Negeri 2 Surakarta.',
-        'My networking background and MTCNA certification help me trace systems end-to-end—from backend code and SQL queries down to Nginx, Docker, and the Linux host running them.',
-        'Right now I am deepening my full-stack development practice with Laravel, Next.js, and TypeScript alongside managing services on my Proxmox home server.',
+        'I have been studying Software Engineering at Universitas Pignatelli Triputra since 2024. I am interested in web application development, database management, IT infrastructure, and computer networking.',
+        'Alongside my academic studies, I gain experience through independent exploration and hands-on practice, from backend development and database management to learning server services such as Nginx, Docker, and Linux. I also pursue this interest through personal projects, including building a server environment with Proxmox.',
+        'I enjoy learning new technologies, understanding how system components work together, and developing technology solutions based on real needs and problems.',
       ],
     },
     // TODO: Isi email, GitHub, LinkedIn, dan path CV PDF (contoh: './assets/documents/cv.pdf')
     email: 'isabagusprakoso@gmail.com',
     githubUrl: 'https://github.com/isabagus',
     linkedinUrl: 'https://www.linkedin.com/in/isa-bagus-67a399300/',
-    cvUrl: null,
+    cvUrl: 'https://drive.google.com/file/d/1Exg6wPVPsu9iEO3DQFoFg2BtYs-ogNda/view?usp=drive_link',
     closingNote: {
       id: 'Saya siap mengikuti wawancara teknis atau membahas detail proyek kapan saja. Silakan hubungi lewat email.',
-      en: 'I am available for technical interviews or project walkthroughs. Feel free to reach out by email.',
+      en: 'I am available for a technical interview or to discuss my projects. Feel free to contact me by email.',
     },
   },
 
@@ -232,11 +237,11 @@ window.PORTFOLIO_DATA = {
 
   certificates: [
     { id: 'huawei', title: 'Data Communication and Network Technology', issuer: 'Huawei ICT Academy', year: '2026', preview: './assets/images/certificates/huawei-data-communication-and-network-technology.png', pdfDriveUrl: 'https://drive.google.com/file/d/1upK1bBtrPqr7BhSIai199bivjSDs2n6d/view?usp=sharing', note: { id: 'Menyelesaikan pelatihan dan ujian dasar komunikasi data serta teknologi jaringan.', en: 'Completed foundational data communication and network technology training and assessment.' } },
-    { id: 'finalis-prototype', title: 'Finalis Lomba Prototype', issuer: 'Pekan Insinyur Peternakan Fapet UGM', year: '2026', preview: './assets/images/certificates/ugm-prototype-competition-finalist-2026.png', pdfDriveUrl: null, note: { id: 'Finalis kategori D4/Sarjana/Profesi Insinyur dengan prototipe Pakan Pintar Qurban.', en: 'Finalist in the D4/Bachelor/Professional Engineer category with the Pakan Pintar Qurban prototype.' } },
-    { id: 'ai-ready-asean', title: 'AI Ready ASEAN: AI Learning Modules (12 Hours)', issuer: 'ASEAN Foundation', year: '2026', preview: './assets/images/certificates/ai-ready-asean-12-hour-learning-modules.png', pdfDriveUrl: null, note: { id: 'Menyelesaikan 12 jam modul pembelajaran AI dari program AI Ready ASEAN.', en: 'Completed 12 hours of AI learning modules through the AI Ready ASEAN program.' } },
-    { id: 'mtcna', title: 'MikroTik Certified Network Associate (MTCNA)', issuer: 'MikroTik', year: '2023', preview: './assets/images/certificates/mikrotik-mtcna-certified-network-associate.png', pdfDriveUrl: null, note: { id: 'Sertifikasi dasar administrasi jaringan MikroTik; berlaku tiga tahun sejak diterbitkan.', en: 'Foundational MikroTik network administration certification, valid for three years from issue.' } },
-    { id: 'id-networkers', title: 'Jaringan Komputer Dasar', issuer: 'ID-Networkers', year: '', preview: './assets/images/certificates/id-networkers-jaringan-komputer-dasar.png', pdfDriveUrl: null, note: { id: 'Menyelesaikan pelatihan dasar jaringan komputer. Sertifikat mencantumkan masa berlaku hingga 1 April 2029.', en: 'Completed foundational computer networking training. The certificate lists validity through April 1, 2029.' } },
-    { id: 'hour-of-code-ai-oceans', title: 'Hour of Code: AI for Oceans', issuer: 'Code.org', year: '', preview: './assets/images/certificates/code-org-hour-of-code-ai-for-oceans.png', pdfDriveUrl: null, note: { id: 'Menyelesaikan aktivitas pengantar konsep AI dan pemrograman melalui tema AI for Oceans.', en: 'Completed an introductory activity on AI and programming concepts through AI for Oceans.' } },
+    { id: 'finalis-prototype', title: { id: 'Finalis Lomba Prototype', en: 'Prototype Competition Finalist' }, issuer: { id: 'Pekan Insinyur Peternakan Fapet UGM', en: 'Faculty of Animal Science Engineering Week, UGM' }, year: '2026', preview: './assets/images/certificates/ugm-prototype-competition-finalist-2026.png', pdfDriveUrl: 'https://drive.google.com/file/d/1ZOgRl4nfdK9drIqc5XiBGyyAKx2jUZRH/view?usp=drive_link', note: { id: 'Finalis kategori D4/Sarjana/Profesi Insinyur dengan prototipe Pakan Pintar Qurban.', en: 'Finalist in the D4/Bachelor/Professional Engineer category with the Pakan Pintar Qurban prototype.' } },
+    { id: 'ai-ready-asean', title: 'AI Ready ASEAN: AI Learning Modules (12 Hours)', issuer: 'ASEAN Foundation', year: '2026', preview: './assets/images/certificates/ai-ready-asean-12-hour-learning-modules.png', pdfDriveUrl: 'https://drive.google.com/file/d/1OemS2yauzazAVypcA60aIFw5gq-F9c6E/view?usp=drive_link', note: { id: 'Menyelesaikan 12 jam modul pembelajaran AI dari program AI Ready ASEAN.', en: 'Completed 12 hours of AI learning modules through the AI Ready ASEAN program.' } },
+    { id: 'mtcna', title: 'MikroTik Certified Network Associate (MTCNA)', issuer: 'MikroTik', year: '2023', preview: './assets/images/certificates/mikrotik-mtcna-certified-network-associate.png', pdfDriveUrl: 'https://drive.google.com/file/d/1K-v5UEpTs25dbEDYLEFaOAvIY4IAO7ms/view?usp=drive_link', note: { id: 'Sertifikasi dasar administrasi jaringan MikroTik; berlaku tiga tahun sejak diterbitkan.', en: 'Foundational MikroTik network administration certification, valid for three years from issue.' } },
+    { id: 'id-networkers', title: { id: 'Jaringan Komputer Dasar', en: 'Basic Computer Networking' }, issuer: 'ID-Networkers', year: '', preview: './assets/images/certificates/id-networkers-jaringan-komputer-dasar.png', pdfDriveUrl: 'https://drive.google.com/file/d/13hzpEzAfNsnD6RmcY9f4d1-rC3DQ49xl/view?usp=drive_link', note: { id: 'Menyelesaikan pelatihan dasar jaringan komputer. Sertifikat mencantumkan masa berlaku hingga 1 April 2029.', en: 'Completed foundational computer networking training. The certificate is valid through April 1, 2029.' } },
+    { id: 'hour-of-code-ai-oceans', title: 'Hour of Code: AI for Oceans', issuer: 'Code.org', year: '', preview: './assets/images/certificates/code-org-hour-of-code-ai-for-oceans.png', pdfDriveUrl: 'https://drive.google.com/file/d/1g8Wt5_aHvXaMh4DE2pw0w6Tr0eAUEDg4/view?usp=drive_link', note: { id: 'Menyelesaikan aktivitas pengantar konsep AI dan pemrograman melalui tema AI for Oceans.', en: 'Completed an introductory activity on AI and programming concepts through AI for Oceans.' } },
   ],
   projects: [
     {
@@ -352,7 +357,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       slug: 'mini-erp',
-      title: 'Mini ERP Percetakan',
+      title: { id: 'Mini ERP Percetakan', en: 'Mini ERP for Printing' },
       year: '2025',
       stackSummary: 'Laravel, Next.js, PHP, TypeScript, PostgreSQL',
       screenshot: '/assets/images/projects/mini-erp.png',
@@ -380,7 +385,7 @@ window.PORTFOLIO_DATA = {
         ],
         en: [
           'Structured operational workflows connecting the front office with warehouse staff.',
-          'Supported separated management of data across multiple brands and warehouses.',
+          'Organized data and workflows across multiple brands and warehouses.',
         ],
       },
       challenges: [
@@ -419,7 +424,7 @@ window.PORTFOLIO_DATA = {
       },
       role: {
         id: 'Merancang dan membangun prototipe web/PWA berisi logika rekomendasi ransum, kalkulator biaya pakan lokal, dan panduan skrining awal gejala PMK.',
-        en: 'Designed and built the web/PWA prototype covering ration estimation, local feed cost calculations, and early PMK screening guidance.',
+        en: 'Designed and built the web/PWA prototype with ration recommendations, local feed cost calculations, and initial foot-and-mouth disease (FMD) symptom screening guidance.',
       },
       stack: ['Next.js', 'TypeScript', 'HTML', 'CSS', 'JavaScript'],
       result: {
@@ -432,19 +437,19 @@ window.PORTFOLIO_DATA = {
           'Memberi keterangan batas fungsi bahwa skrining bukan diagnosis medis dokter hewan.',
         ],
         en: [
-          'Implemented NASEM/NRC reference logic and local ingredient pricing inputs.',
-          'Added clear boundaries stating screening outputs are informational and not clinical diagnoses.',
+          'Applied NASEM/NRC nutritional references and local feed ingredient prices in the web calculations.',
+          'Clarified that the initial foot-and-mouth disease screening is informational and not a veterinary diagnosis.',
         ],
       },
       challenges: [
         {
           challenge: {
             id: 'Menyajikan hasil estimasi ransum dan skrining penyakit tanpa memberi klaim kepastian medis.',
-            en: 'Presenting ration and symptom outputs without implying medical certainty.',
+            en: 'Presenting ration estimates and disease screening without implying diagnostic certainty.',
           },
           solution: {
             id: 'Melabeli setiap hasil secara eksplisit sebagai estimasi berbasis referensi pada tahap prototipe.',
-            en: 'Labeled every output clearly as a reference-based prototype estimate.',
+            en: 'Clearly labeled each output as a reference-based estimate from a prototype.',
           },
         },
       ],
@@ -460,13 +465,13 @@ window.PORTFOLIO_DATA = {
     {
       slug: 'mini-home-server',
       title: 'Mini Home Server',
-      year: '2025 – sekarang',
+      year: { id: '2025 – sekarang', en: '2025 – present' },
       stackSummary: 'Proxmox, Docker, Nginx, Tailscale',
       // TODO: Tambahkan screenshot aman (.jpg/.jpeg/.png) di assets/images/projects/homelab.png
       screenshot: '/assets/images/projects/proxmox.png',
       overview: {
         id: 'Server belajar pribadi berbasis Proxmox yang menjalankan container Docker, layanan database, web server Nginx sebagai reverse proxy, dan Tailscale sebagai alat koneksi jaringan.',
-        en: 'Personal Proxmox learning server running Docker containers, database services, Nginx reverse proxies, and a MikroTik router.',
+        en: 'Personal Proxmox-based learning server running Docker containers, database services, Nginx as a reverse proxy, and Tailscale for network connectivity.',
       },
       problem: {
         id: 'Membutuhkan lingkungan server dan jaringan nyata untuk mempraktikkan deployment aplikasi web, isolasi layanan, dan routing di luar localhost.',
@@ -474,7 +479,7 @@ window.PORTFOLIO_DATA = {
       },
       role: {
         id: 'Merancang dan merakit server pribadi dari laptop bekas dengan Proxmox, menjalankan container Docker, memasang Nginx sebagai reverse proxy, dan Tailscale sebagai alat koneksi jaringan.',
-        en: 'Set up Proxmox nodes, ran Docker containers, configured Nginx reverse proxies, and managed MikroTik routing and firewall rules in a lab setup.',
+        en: 'Built a personal server from a used laptop with Proxmox, ran Docker containers, configured Nginx as a reverse proxy, and used Tailscale for network connectivity.',
       },
       stack: ['Proxmox', 'Docker', 'Nginx', 'Tailscale'],
       result: {
@@ -488,7 +493,7 @@ window.PORTFOLIO_DATA = {
         ],
         en: [
           'Separated test application and database workloads into Proxmox VMs and Docker containers.',
-          'Configured Nginx reverse proxy blocks and local network segmentation via MikroTik.',
+          'Configured Nginx virtual hosts as reverse proxies and segmented the local network using MikroTik.',
         ],
       },
       challenges: [
@@ -508,7 +513,7 @@ window.PORTFOLIO_DATA = {
           'Lingkungan belajar pribadi (homelab), bukan infrastruktur produksi enterprise. IP privat dan konfigurasi keamanan tidak dipublikasikan.',
         ],
         en: [
-          'Personal learning homelab rather than enterprise infrastructure; private IPs and firewall rules are omitted.',
+          'A personal learning homelab rather than enterprise infrastructure; private IP addresses and security settings are not published.',
         ],
       },
       commandSnippet: {

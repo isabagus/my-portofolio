@@ -58,6 +58,7 @@ function getInitialLang() {
 
 function pick(localized, lang = currentLang) {
   if (!localized) return '';
+  if (typeof localized === 'string') return localized;
   return localized[lang] ?? localized.id ?? '';
 }
 
@@ -140,7 +141,7 @@ function renderHero(lang) {
 
   const focusGrid = document.getElementById('hero-focus-grid');
   focusGrid.replaceChildren(
-    ...profile.focusAreas.map((area) => createEl('div', { className: 'focus-tile', text: area }))
+    ...profile.focusAreas.map((area) => createEl('div', { className: 'focus-tile', text: pick(area, lang) }))
   );
 }
 
@@ -176,9 +177,9 @@ function renderCertificates(lang) {
     const topPreview = cert.preview
       ? createEl('button', {
           type: 'button', className: 'cert-preview-trigger',
-          'aria-label': `${t.projects.viewImage}: ${cert.title}`,
-          onClick: () => openImageLightbox(cert.preview, cert.title),
-        }, [createEl('img', { src: cert.preview, alt: cert.title, loading: 'lazy' })])
+          'aria-label': `${t.projects.viewImage}: ${pick(cert.title, lang)}`,
+          onClick: () => openImageLightbox(cert.preview, pick(cert.title, lang)),
+        }, [createEl('img', { src: cert.preview, alt: pick(cert.title, lang), loading: 'lazy' })])
       : createEl('div', { className: 'preview-placeholder', text: t.certificates.pdfUnavailable });
     const action = cert.pdfDriveUrl
       ? createExternalLink(cert.pdfDriveUrl, t.certificates.openPdf, 'inline-link')
@@ -188,8 +189,8 @@ function renderCertificates(lang) {
       topPreview,
       createEl('div', { className: 'cert-body' }, [
         createEl('div', {}, [
-          createEl('h3', { className: 'cert-title', text: cert.title }),
-          createEl('p', { className: 'cert-meta', text: cert.year ? `${cert.issuer} (${cert.year})` : cert.issuer }),
+          createEl('h3', { className: 'cert-title', text: pick(cert.title, lang) }),
+          createEl('p', { className: 'cert-meta', text: cert.year ? `${pick(cert.issuer, lang)} (${cert.year})` : pick(cert.issuer, lang) }),
         ]),
         createEl('p', { className: 'cert-note', text: pick(cert.note, lang) }),
         createEl('div', { className: 'cert-actions' }, [action]),
@@ -211,12 +212,12 @@ function buildProjectPreview(project, lang) {
     return createEl('div', {
       className: 'preview-placeholder preview-placeholder-dark',
       role: 'img',
-      'aria-label': `${t.projects.previewUnavailable}: ${project.title}`,
+      'aria-label': `${t.projects.previewUnavailable}: ${pick(project.title, lang)}`,
       text: t.projects.previewUnavailable,
     });
   }
 
-  const alt = pick(project.screenshot?.alt, lang) || project.title;
+  const alt = pick(project.screenshot?.alt, lang) || pick(project.title, lang);
   return createEl(
     'button',
     {
@@ -295,14 +296,14 @@ function renderProjects(lang) {
       createEl('div', { className: 'project-body' }, [
         createEl('div', { className: 'project-meta' }, [
           createEl('span', { text: project.stackSummary }),
-          createEl('span', { text: project.year }),
+          createEl('span', { text: pick(project.year, lang) }),
         ]),
         createEl('div', {}, [
           createEl('button', {
             type: 'button',
             className: 'project-title-btn',
             'aria-expanded': String(isOpen),
-            text: project.title,
+            text: pick(project.title, lang),
             onClick: toggleExpand,
           }),
           createEl('p', { className: 'project-overview', text: pick(project.overview, lang) }),
@@ -339,7 +340,7 @@ function openProjectDialog(project, lang) {
     ? createEl('div', { className: 'dialog-screenshot' }, [
         createEl('img', {
           src: screenshotSrc,
-          alt: pick(project.screenshot?.alt, lang) || project.title,
+          alt: pick(project.screenshot?.alt, lang) || pick(project.title, lang),
         }),
       ])
     : null;
@@ -405,8 +406,8 @@ function openProjectDialog(project, lang) {
   body.replaceChildren(
     createEl('header', { className: 'dialog-header' }, [
       createEl('div', {}, [
-        createEl('p', { className: 'dialog-year', text: project.year }),
-        createEl('h2', { id: 'project-dialog-title', className: 'dialog-title', text: project.title }),
+        createEl('p', { className: 'dialog-year', text: pick(project.year, lang) }),
+        createEl('h2', { id: 'project-dialog-title', className: 'dialog-title', text: pick(project.title, lang) }),
       ]),
       createEl('button', {
         type: 'button',
