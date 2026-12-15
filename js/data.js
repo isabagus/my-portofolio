@@ -209,7 +209,7 @@ window.PORTFOLIO_DATA = {
     email: 'isabagusprakoso@gmail.com',
     githubUrl: 'https://github.com/isabagus',
     linkedinUrl: 'https://www.linkedin.com/in/isa-bagus-67a399300/',
-    cvUrl: 'https://drive.google.com/file/d/1Exg6wPVPsu9iEO3DQFoFg2BtYs-ogNda/view?usp=drive_link',
+    cvUrl: 'https://drive.google.com/file/d/1hQw87t15RbdZcUl7kjO76j_VwJMbr0gR/view?usp=drive_link',
     closingNote: {
       id: 'Saya siap mengikuti wawancara teknis atau membahas detail proyek kapan saja. Silakan hubungi lewat email.',
       en: 'I am available for a technical interview or to discuss my projects. Feel free to contact me by email.',
