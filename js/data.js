@@ -236,6 +236,7 @@ window.PORTFOLIO_DATA = {
   ],
 
   certificates: [
+    { id: 'sap01-overview', title: 'SAP01 - SAP Overview', issuer: 'SAP University Partnership Program', year: '2025', preview: './assets/images/certificates/sap.png', pdfDriveUrl: 'https://drive.google.com/file/d/1tSiX7kq3iqrGlR1ZXoATQuqESBsmGCfw/view?usp=drive_link', note: { id: 'Menyelesaikan kursus SAP01 - SAP Overview melalui SAP University Partnership Program, bekerja sama dengan Universitas Kristen Duta Wacana.', en: 'Completed the SAP01 - SAP Overview course through the SAP University Partnership Program, in collaboration with Universitas Kristen Duta Wacana.' } },
     { id: 'huawei', title: 'Data Communication and Network Technology', issuer: 'Huawei ICT Academy', year: '2026', preview: './assets/images/certificates/huawei-data-communication-and-network-technology.png', pdfDriveUrl: 'https://drive.google.com/file/d/1upK1bBtrPqr7BhSIai199bivjSDs2n6d/view?usp=sharing', note: { id: 'Menyelesaikan pelatihan dan ujian dasar komunikasi data serta teknologi jaringan.', en: 'Completed foundational data communication and network technology training and assessment.' } },
     { id: 'finalis-prototype', title: { id: 'Finalis Lomba Prototype', en: 'Prototype Competition Finalist' }, issuer: { id: 'Pekan Insinyur Peternakan Fapet UGM', en: 'Faculty of Animal Science Engineering Week, UGM' }, year: '2026', preview: './assets/images/certificates/ugm-prototype-competition-finalist-2026.png', pdfDriveUrl: 'https://drive.google.com/file/d/1ZOgRl4nfdK9drIqc5XiBGyyAKx2jUZRH/view?usp=drive_link', note: { id: 'Finalis kategori D4/Sarjana/Profesi Insinyur dengan prototipe Pakan Pintar Qurban.', en: 'Finalist in the D4/Bachelor/Professional Engineer category with the Pakan Pintar Qurban prototype.' } },
     { id: 'ai-ready-asean', title: 'AI Ready ASEAN: AI Learning Modules (12 Hours)', issuer: 'ASEAN Foundation', year: '2026', preview: './assets/images/certificates/ai-ready-asean-12-hour-learning-modules.png', pdfDriveUrl: 'https://drive.google.com/file/d/1OemS2yauzazAVypcA60aIFw5gq-F9c6E/view?usp=drive_link', note: { id: 'Menyelesaikan 12 jam modul pembelajaran AI dari program AI Ready ASEAN.', en: 'Completed 12 hours of AI learning modules through the AI Ready ASEAN program.' } },
@@ -247,7 +248,7 @@ window.PORTFOLIO_DATA = {
     {
       slug: 'e-report',
       title: 'E-Report',
-      year: '2025',
+      year: '2026',
       stackSummary: 'Next.js, Laravel, MySQL, HTML, CSS, JavaScript',
       // TODO: Tambahkan screenshot teranonimkan (.jpg/.jpeg/.png) di assets/images/projects/e-report.png
       screenshot: '/assets/images/projects/frontend_e-report.png',
@@ -302,7 +303,7 @@ window.PORTFOLIO_DATA = {
     {
       slug: 'hrispro-payroll',
       title: 'HRISPro-Payroll',
-      year: '2025',
+      year: '2026',
       stackSummary: 'Laravel 13, PHP, MySQL',
       screenshot: '/assets/images/projects/hris-payroll.png',
       overview: {
@@ -358,7 +359,7 @@ window.PORTFOLIO_DATA = {
     {
       slug: 'mini-erp',
       title: { id: 'Mini ERP Percetakan', en: 'Mini ERP for Printing' },
-      year: '2025',
+      year: '2026',
       stackSummary: 'Laravel, Next.js, PHP, TypeScript, PostgreSQL',
       screenshot: '/assets/images/projects/mini-erp.png',
       overview: {
@@ -465,7 +466,7 @@ window.PORTFOLIO_DATA = {
     {
       slug: 'mini-home-server',
       title: 'Mini Home Server',
-      year: { id: '2025 – sekarang', en: '2025 – present' },
+      year: { id: '2026', en: '2026' },
       stackSummary: 'Proxmox, Docker, Nginx, Tailscale',
       // TODO: Tambahkan screenshot aman (.jpg/.jpeg/.png) di assets/images/projects/homelab.png
       screenshot: '/assets/images/projects/proxmox.png',
